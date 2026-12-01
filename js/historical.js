@@ -132,7 +132,7 @@ start(["model_inputs.json"], (inputs) => {
 
   function update() {
     const pct = Number(fixed(r.vsPeak2035 * 100, 0));
-    setTitle(el("title"), `At ${c.TARGETS[LAST]}% of GDP NATO Target, UK Military Spending Would Be ${Math.abs(pct)}% `
+    setTitle(el("title"), `At the ${c.TARGETS[LAST]}% of GDP NATO Target, UK Military Spending Would Be ${Math.abs(pct)}% `
       + `${pct >= 0 ? "above" : "below"} Its Cold War Peak`);
     el("description").textContent = `UK military spending in real terms on NATO definitions, £bn at ${prices}`;
     const hist = r.histYears.map((y, i) => [y, r.realHist[i] / 1000]);
